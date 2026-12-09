@@ -1,0 +1,6 @@
+{
+  "files": {
+    "README.md": "[ok](docs/a.md) [bad](missing.md)",
+    "docs/a.md": "[escape](../../x)"
+  }
+}

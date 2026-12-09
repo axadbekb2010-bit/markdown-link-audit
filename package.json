@@ -1,0 +1,16 @@
+{
+  "name": "markdown-link-audit",
+  "version": "0.1.0",
+  "description": "Find missing local Markdown link targets and paths escaping a documentation root.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node cli.mjs"
+  },
+  "exports": "./index.mjs"
+}
