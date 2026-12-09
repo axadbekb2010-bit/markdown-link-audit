@@ -50,8 +50,13 @@ List of {file, target, reason} issues for missing files, invalid URL encoding, o
 ## Library
 
 ```js
-import { run } from './index.mjs';
-const result = await run({"files":{"README.md":"[ok](docs/a.md) [bad](missing.md)","docs/a.md":"[escape](../../x)"}});
+import { run } from "./index.mjs";
+const result = await run({
+  files: {
+    "README.md": "[ok](docs/a.md) [bad](missing.md)",
+    "docs/a.md": "[escape](../../x)",
+  },
+});
 ```
 
 The CLI accepts a UTF-8 JSON file path as its only argument, or reads JSON from standard input. It writes JSON to stdout. Invalid input produces an error on stderr and exit code 1. It does not modify input files.
